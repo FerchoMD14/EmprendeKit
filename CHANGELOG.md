@@ -1,5 +1,11 @@
 # Historial de cambios
 
+## 0.2.1
+
+- Enlace a comentarios y sugerencias públicas de GitHub desde la aplicación.
+- Guías de contribución y seguridad, código de conducta, plan de desarrollo y plantillas de incidencias y pull requests.
+- Sin cambios en las fórmulas, las dependencias ni la gestión de datos ingresados.
+
 ## 0.2.0
 
 - Presupuesto con asignaciones por categoría, reserva y saldo o faltante.
