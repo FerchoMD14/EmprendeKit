@@ -27,7 +27,19 @@ jobs:
         with:
           node-version: '22'
           cache: npm
+      - name: Generate candidate lockfile on this PR
+        run: npm install --package-lock-only --ignore-scripts --no-audit --no-fund
+      - uses: actions/upload-artifact@v7.0.2
+        with:
+          name: candidate-package-lock
+          path: package-lock.json
+          retention-days: 1
       - run: npm ci --no-audit --no-fund
+      - name: Verify resolved test dependencies
+        run: |
+          node -e 'const p = require("./package-lock.json").packages; const byName = (n) => Object.entries(p).filter(([key]) => key.endsWith("node_modules/" + n)); for (const n of ["vitest", "@vitest/mocker"]) { const entries = byName(n); if (entries.length !== 1 || entries[0][1].version !== "4.1.12") throw Error("Unexpected " + n); console.log(n, entries[0][1].version); } if (byName("tinypool").length) throw Error("tinypool remains"); console.log("tinypool absent");'
+      - name: Audit candidate dependencies
+        run: npm audit --audit-level=moderate
       - run: npm test
       - run: npm run build
       - uses: actions/upload-artifact@v7.0.2
