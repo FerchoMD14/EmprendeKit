@@ -21,7 +21,7 @@ Gracias por ayudar a que los cálculos básicos de un pequeño negocio sean más
    npm run dev
    ```
 
-   Requiere Node.js 22 o superior y npm.
+   Requiere Node.js 22.12+ (rama 22.x), 24.x o 26+ y npm.
 
 3. Mantén las fórmulas puras en `src/formulas.ts`, las pruebas en `tests/formulas.test.ts` y los supuestos en `docs/formulas.md`. Usa React y TypeScript; evita añadir dependencias sin una razón concreta.
 4. Valida importes, cantidades, porcentajes y casos límite. Respeta la navegación por teclado, las etiquetas de formulario, los mensajes en español y una pantalla móvil de 320 px.

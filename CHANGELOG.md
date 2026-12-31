@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## 0.2.2
+
+- Actualización de seguridad de Vitest a 5.1.2 y de sus dependencias de pruebas; se elimina la dependencia transitiva tinypool.
+- Auditoría de dependencias en CI; se conserva la instalación reproducible con `npm ci`.
+- Requisito de Node.js ajustado a las versiones compatibles con Vitest.
+- Se mantienen las seis calculadoras, la privacidad de los datos y la interfaz de la versión anterior.
+
 ## 0.2.1
 
 - Enlace a comentarios y sugerencias públicas de GitHub desde la aplicación.

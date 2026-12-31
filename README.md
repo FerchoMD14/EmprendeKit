@@ -6,7 +6,7 @@ Herramientas de código abierto para pequeños negocios y emprendedores. Seis ca
 
 [Abre EmprendeKit en tu navegador](https://ferchomd14.github.io/EmprendeKit/). No requiere instalar nada ni crear una cuenta.
 
-## Versión 0.2.1
+## Versión 0.2.2
 
 - **Costos de producción:** lista editable de materiales, cantidades y costos por unidad de medida, más empaques, mano de obra y otros costos del lote.
 - **Precio de venta:** precio sugerido en función del costo y margen bruto objetivo.
@@ -19,7 +19,7 @@ Las calculadoras operan en el navegador del usuario. No requieren cuentas, bases
 
 ## Ejecutar localmente
 
-Requisitos: Node.js 22 o superior y npm.
+Requisitos: Node.js 22.12+ (rama 22.x), 24.x o 26+ y npm.
 
 ```bash
 git clone https://github.com/FerchoMD14/EmprendeKit.git

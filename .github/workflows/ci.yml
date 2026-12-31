@@ -28,6 +28,8 @@ jobs:
           node-version: '22'
           cache: npm
       - run: npm ci --no-audit --no-fund
+      - name: Audit dependencies (moderate or higher)
+        run: npm audit --audit-level=moderate
       - run: npm test
       - run: npm run build
       - uses: actions/upload-artifact@v7.0.2
