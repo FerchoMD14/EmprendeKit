@@ -6,7 +6,7 @@ Herramientas de código abierto para pequeños negocios y emprendedores. Seis ca
 
 [Abre EmprendeKit en tu navegador](https://ferchomd14.github.io/EmprendeKit/). No requiere instalar nada ni crear una cuenta.
 
-## Versión 0.2.0
+## Versión 0.2.1
 
 - **Costos de producción:** lista editable de materiales, cantidades y costos por unidad de medida, más empaques, mano de obra y otros costos del lote.
 - **Precio de venta:** precio sugerido en función del costo y margen bruto objetivo.
@@ -40,17 +40,16 @@ npm run preview
 
 Consulta [la documentación de fórmulas y supuestos](docs/formulas.md). EmprendeKit es una herramienta educativa y de apoyo a decisiones; no calcula automáticamente impuestos ni sustituye un sistema contable.
 
-## Desarrollo y contribuciones
+## Comunidad y contribuciones
 
-La aplicación utiliza React, TypeScript, Vite, Tailwind CSS y Vitest. El núcleo de cálculo vive en `src/formulas.ts` y es independiente de la interfaz. Las contribuciones y reportes de errores son bienvenidos: consulta [CONTRIBUTING.md](CONTRIBUTING.md).
+EmprendeKit busca que más pequeños negocios puedan comprender sus cálculos básicos. Si lo utilizas, puedes ayudar sin saber programar: prueba una herramienta, comparte un ejemplo ficticio o explica qué parte te resultó difícil.
 
-### Próximos pasos propuestos
+- [Reportar un error o proponer una mejora](https://github.com/FerchoMD14/EmprendeKit/issues/new/choose).
+- [Ver tareas abiertas](https://github.com/FerchoMD14/EmprendeKit/issues).
+- [Guía para contribuir](CONTRIBUTING.md), [código de conducta](CODE_OF_CONDUCT.md) y [política de seguridad](SECURITY.md).
+- [Plan de desarrollo](ROADMAP.md) e [historial de cambios](CHANGELOG.md).
 
-- Próxima fase: validar las nuevas calculadoras y priorizar mejoras.
-- Futuro: evaluar registro local de productos, inventario, ventas, gastos e informes.
-- 1.0: herramientas integradas y documentación ampliada.
-
-Estos hitos son orientativos y no son promesas de fechas de lanzamiento.
+La aplicación utiliza React, TypeScript, Vite, Tailwind CSS y Vitest. El núcleo de cálculo vive en `src/formulas.ts` y es independiente de la interfaz. Las contribuciones se revisan mediante pull requests y se prueban antes de integrarse. No publiques información personal, datos financieros reales ni credenciales en el repositorio.
 
 ## Licencia
 

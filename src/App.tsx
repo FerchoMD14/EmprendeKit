@@ -306,6 +306,6 @@ export default function App() {
     <a className="skip-link" href="#main-content" onClick={event => { event.preventDefault(); main.current?.focus(); }}>Saltar al contenido</a>
     <Header />
     <main id="main-content" ref={main} tabIndex={-1} className="main">{page === 'inicio' ? <Home /> : <Calculator key={page} tool={page} currency={currency} setCurrency={setCurrency} />}</main>
-    <footer className="footer"><a href={repository} target="_blank" rel="noreferrer"><Github size={18} aria-hidden="true" /> Proyecto de código abierto · MIT</a><span>v0.2.0</span></footer>
+    <footer className="footer"><a href={repository} target="_blank" rel="noreferrer"><Github size={18} aria-hidden="true" /> Proyecto de código abierto · MIT</a><a href={`${repository}/issues/new/choose`} target="_blank" rel="noreferrer">Comentarios y sugerencias (GitHub)</a><span>v0.2.1</span></footer>
   </div>;
 }
