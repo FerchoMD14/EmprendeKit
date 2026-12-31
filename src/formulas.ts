@@ -48,3 +48,31 @@ export function parseNumber(input: string): number {
   if (input.trim() === '') return NaN;
   return Number(input);
 }
+
+
+/** Cada cantidad se expresa en la misma unidad de medida que su costo. Una lista vacía suma cero. */
+export function materialCosts(rows: ReadonlyArray<{ quantity: number; unitCost: number }>) {
+  if (!rows.every(row => nonNegative(row.quantity) && nonNegative(row.unitCost))) return null;
+  const subtotals = rows.map(row => row.quantity * row.unitCost);
+  const total = subtotals.reduce((sum, subtotal) => sum + subtotal, 0);
+  if (![...subtotals, total].every(Number.isFinite)) return null;
+  return { subtotals, total };
+}
+
+export function budgetPlan(available: number, allocations: readonly number[]) {
+  if (!nonNegative(available) || !allocations.every(nonNegative)) return null;
+  const total = allocations.reduce((sum, amount) => sum + amount, 0);
+  if (!Number.isFinite(total)) return null;
+  const difference = available - total;
+  // Evita un faltante residual causado únicamente por la representación binaria de los decimales.
+  const balance = Math.abs(difference) <= Number.EPSILON * Math.max(available, total) * Math.max(1, allocations.length) ? 0 : difference;
+  const usedPct = available === 0 ? null : total / available * 100;
+  if (usedPct !== null && !Number.isFinite(usedPct)) return null;
+  return { total, balance, usedPct };
+}
+
+export function discountPrice(price: number, discount: number) {
+  if (!positive(price) || !nonNegative(discount) || discount > 100) return null;
+  const savings = price * (discount / 100);
+  return { savings, finalPrice: price - savings };
+}

@@ -1,19 +1,21 @@
 # EmprendeKit
 
-Herramientas de código abierto para pequeños negocios y emprendedores. La versión inicial propone cuatro calculadoras sencillas para conocer los costos, definir precios, entender los márgenes y estimar las ventas necesarias para cubrir los costos fijos.
+Herramientas de código abierto para pequeños negocios y emprendedores. Seis calculadoras sencillas para conocer costos, definir precios, entender márgenes, estimar el punto de equilibrio, planear presupuestos y calcular descuentos.
 
 ## Usar EmprendeKit
 
 [Abre EmprendeKit en tu navegador](https://ferchomd14.github.io/EmprendeKit/). No requiere instalar nada ni crear una cuenta.
 
-## Primera versión (0.1.0)
+## Versión 0.2.0
 
-- **Costos de producción:** materiales, empaques, mano de obra y otros costos del lote.
+- **Costos de producción:** lista editable de materiales, cantidades y costos por unidad de medida, más empaques, mano de obra y otros costos del lote.
 - **Precio de venta:** precio sugerido en función del costo y margen bruto objetivo.
 - **Margen de utilidad:** utilidad bruta unitaria y total, margen y recargo sobre costo.
 - **Punto de equilibrio:** contribución unitaria y unidades necesarias para cubrir costos fijos.
+- **Presupuesto:** dinero disponible, asignaciones por categoría, reserva y saldo o faltante.
+- **Descuentos:** ahorro y precio final a partir de un porcentaje de descuento.
 
-Las calculadoras operan en el navegador del usuario. No requieren cuentas, bases de datos, credenciales ni el envío de información financiera a un servidor. La primera versión usa MXN y español. Los valores iniciales son ejemplos ficticios.
+Las calculadoras operan en el navegador del usuario. No requieren cuentas, bases de datos, credenciales ni el envío de información financiera a un servidor. La interfaz está en español y permite seleccionar MXN o USD; no convierte divisas. La moneda se conserva al navegar dentro de la aplicación, pero los datos y las preferencias no se guardan al recargar. Al salir de una calculadora se reinician sus campos de ejemplo. Los valores iniciales son ejemplos ficticios.
 
 ## Ejecutar localmente
 
@@ -44,8 +46,8 @@ La aplicación utiliza React, TypeScript, Vite, Tailwind CSS y Vitest. El núcle
 
 ### Próximos pasos propuestos
 
-- 0.2: registro local de productos e inventario básico.
-- 0.3: registro de ventas, gastos e informes.
+- Próxima fase: validar las nuevas calculadoras y priorizar mejoras.
+- Futuro: evaluar registro local de productos, inventario, ventas, gastos e informes.
 - 1.0: herramientas integradas y documentación ampliada.
 
 Estos hitos son orientativos y no son promesas de fechas de lanzamiento.
