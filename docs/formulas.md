@@ -1,8 +1,10 @@
 # Fórmulas y supuestos
 
-Todos los importes deben estar expresados en la misma moneda (MXN en esta versión). Las entradas son números no negativos, salvo que se indique que deben ser positivos; las cantidades de unidades son enteras.
+Todos los importes deben estar expresados en la misma moneda (MXN o USD, seleccionados por el usuario; no hay conversión de divisas). Las entradas son números no negativos, salvo que se indique que deben ser positivos; las cantidades de unidades son enteras.
 
 ## Costos de producción
+
+Subtotal de cada material = cantidad utilizada × costo por unidad de medida. Total de materiales = suma de subtotales. Si se usa una fracción de un paquete, calcula el costo por la misma unidad de medida antes de capturarlo (por ejemplo, costo por kg).
 
 Costo total del lote = materiales + empaques + mano de obra + otros costos atribuibles.
 
@@ -39,3 +41,18 @@ Contribución unitaria = precio − costo variable unitario.
 Unidades de equilibrio = costos fijos / contribución unitaria, redondeadas hacia arriba a una unidad entera. Ingresos necesarios = unidades de equilibrio × precio.
 
 Si la contribución unitaria es cero o negativa, no se alcanza el equilibrio mediante ventas adicionales. El modelo supone precio, costo variable y costos fijos constantes durante un mismo periodo; no modela descuentos por volumen, restricciones de capacidad ni impuestos. Los costos variables deben incluir las comisiones u otros cargos que correspondan a cada venta.
+
+
+## Presupuesto
+
+Total asignado = materiales y compras + gastos de operación + marketing y ventas + otros gastos + reserva para imprevistos.
+
+Saldo sin asignar = dinero disponible − total asignado. Si es negativo, se muestra el faltante. Porcentaje asignado = total asignado / dinero disponible × 100; no aplica con dinero disponible cero.
+
+Todos los importes deben corresponder al mismo periodo o proyecto. La reserva es dinero apartado, no necesariamente un gasto realizado. Se evita mostrar un faltante residual atribuible únicamente a errores de precisión binaria.
+
+## Descuentos
+
+Ahorro = precio original × descuento / 100. Precio final = precio original − ahorro.
+
+Precio original positivo y descuento entre 0 y 100% incluidos. Los importes se redondean solo para su presentación. El resultado no calcula el margen ni considera impuestos o comisiones.

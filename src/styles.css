@@ -15,9 +15,9 @@
 * { box-sizing: border-box; }
 body { margin: 0; min-width: 320px; }
 a { color: inherit; text-decoration: none; }
-button, input, summary { font: inherit; }
+button, input, select, summary { font: inherit; }
 button, summary { cursor: pointer; }
-a:focus-visible, button:focus-visible, input:focus-visible, summary:focus-visible { outline: 3px solid #52a98a; outline-offset: 3px; }
+a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, summary:focus-visible { outline: 3px solid #52a98a; outline-offset: 3px; }
 .skip-link { position: fixed; top: 8px; left: 12px; transform: translateY(-160%); z-index: 10; background: var(--white); border: 2px solid var(--green); padding: 8px 12px; border-radius: 6px; }
 .skip-link:focus { transform: none; }
 .shell { max-width: 1060px; margin: 0 auto; padding: 0 36px; min-height: 100vh; display: flex; flex-direction: column; }
@@ -52,8 +52,29 @@ h1 { margin: 0; font-size: clamp(30px, 4.2vw, 46px); font-weight: 760; letter-sp
 .calculator-grid { display: grid; grid-template-columns: minmax(250px, .87fr) minmax(0, 1.35fr); align-items: start; gap: 22px; }
 .input-panel, .results { background: var(--white); border: 1px solid var(--line); border-radius: 12px; min-width: 0; }
 .input-panel { padding: 21px; }
-.currency { display: flex; justify-content: space-between; align-items: center; font-size: 14px; margin: 0 0 20px; color: var(--muted); padding-bottom: 13px; border-bottom: 1px solid var(--line); }
-.currency strong { font-weight: 700; color: var(--navy); }
+.currency { display: flex; flex-wrap: wrap; gap: 8px; justify-content: space-between; align-items: center; font-size: 14px; margin: 0 0 20px; color: var(--muted); padding-bottom: 13px; border-bottom: 1px solid var(--line); }
+.currency label { font-weight: 650; color: var(--navy); }
+.currency select { min-width: 0; max-width: 100%; flex: 1 1 170px; padding: 9px; border: 1px solid #c6d0dc; border-radius: 7px; color: var(--navy); background: #fff; font-size: 14px; }
+.currency small, .field-help { flex-basis: 100%; color: var(--muted); font-size: 12px; line-height: 1.5; }
+.materials, .material-row { min-width: 0; margin: 0; padding: 0; border: 0; }
+.materials { margin-bottom: 22px; }
+.materials > legend { font-weight: 720; font-size: 15px; color: var(--navy); margin-bottom: 6px; }
+.field-help { margin: 0 0 12px; }
+.material-row { background: #f8fafc; border: 1px solid var(--line); padding: 12px; border-radius: 9px; margin: 0 0 12px; }
+.material-row legend { color: var(--green); padding: 0 5px; font-weight: 650; font-size: 13px; }
+.material-row .field { margin-bottom: 12px; min-width: 0; }
+.material-row .field label { font-size: 12px; }
+.material-values { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 9px; align-items: end; }
+.material-row input { padding: 8px; }
+.material-bottom, .materials-total { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 6px 10px; font-size: 12px; overflow-wrap: anywhere; }
+.material-bottom strong { color: var(--navy); }
+.remove-material, .add-material { display: inline-flex; align-items: center; justify-content: center; gap: 6px; font-weight: 650; border-radius: 7px; }
+.remove-material { color: #a92e24; min-height: 36px; padding: 4px 6px; border: 0; background: transparent; font-size: 12px; }
+.remove-material:hover { background: #fce9e6; }
+.add-material { width: 100%; min-height: 42px; background: var(--mint); color: var(--green); border: 1px solid #b8d9cb; padding: 10px; font-size: 14px; }
+.add-material:hover { background: #d1eadc; }
+.materials-total { color: var(--green); font-size: 14px; padding: 12px 0; border-bottom: 1px solid var(--line); }
+.materials-total strong { font-variant-numeric: tabular-nums; }
 .field { margin-bottom: 19px; }
 .field label { display: block; font-size: 14px; font-weight: 650; margin-bottom: 7px; line-height: 1.4; }
 .field input { display: block; width: 100%; min-height: 43px; border: 1px solid #c6d0dc; border-radius: 7px; padding: 8px 12px; font-size: 16px; color: var(--navy); background: #fff; }
